@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>A Responsible Reader's Map to Yono Game Directory Pages</title>
+  <meta name="description" content="A transparent 18+ reading guide for checking page identity, source claims, and exact URLs across selected Yono game directory listings.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <style>
+    :root {
+      --ink:#17211d; --muted:#5a6660; --paper:#f6faf7; --card:#ffffff;
+      --line:#d8e4dc; --green:#156b4b; --green2:#0d5138; --mint:#dff4e8;
+      --amber:#fff1c9; --red:#8c2f28; --shadow:0 18px 50px rgba(18,58,41,.12);
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:linear-gradient(180deg,#edf8f1 0,#f8fbf9 34rem,#f6faf7 100%);color:var(--ink);font:17px/1.72 system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:var(--green2);text-decoration-thickness:2px;text-underline-offset:3px}
+    a:hover{color:#093d2a}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
+    header{padding:24px 0}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.01em;text-decoration:none;color:var(--ink)}
+    .mark{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:var(--green);color:#fff;box-shadow:0 8px 20px rgba(21,107,75,.25)}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:center;padding:64px 0 70px}
+    .eyebrow{display:inline-flex;gap:8px;align-items:center;padding:7px 12px;border:1px solid #bcd9c8;background:#fff;border-radius:999px;color:var(--green2);font-size:.82rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+    h1{font-size:clamp(2.3rem,6vw,5.4rem);line-height:.98;letter-spacing:-.055em;margin:22px 0 24px;max-width:820px}
+    .lead{font-size:1.16rem;color:#405048;max-width:730px}.notice{margin-top:28px;padding:17px 19px;border-left:5px solid var(--red);background:#fff7f4;border-radius:0 14px 14px 0;color:#5f2d29}
+    .visual{position:relative;min-height:420px;padding:30px;border-radius:30px;background:radial-gradient(circle at 25% 15%,#81d3a5,transparent 34%),linear-gradient(145deg,#164e39,#0d3024);box-shadow:var(--shadow);overflow:hidden}
+    .visual:after{content:"";position:absolute;inset:auto -70px -110px auto;width:280px;height:280px;border:55px solid rgba(255,255,255,.08);border-radius:50%}
+    .screen{position:relative;z-index:1;background:rgba(255,255,255,.96);border-radius:20px;padding:21px;box-shadow:0 16px 40px rgba(0,0,0,.2)}
+    .screen small{color:var(--muted)}.row{display:grid;grid-template-columns:44px 1fr;gap:13px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}
+    .icon{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--mint);font-weight:900;color:var(--green2)}
+    main section{padding:76px 0}.soft{background:#eaf5ee;border-block:1px solid var(--line)}
+    h2{font-size:clamp(1.9rem,4vw,3.2rem);line-height:1.08;letter-spacing:-.035em;margin:0 0 20px}h3{font-size:1.25rem;line-height:1.25;margin:0 0 10px}
+    .intro{max-width:790px;color:var(--muted);margin-bottom:34px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 10px 30px rgba(26,73,51,.06)}
+    .card .num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--mint);color:var(--green2);font-weight:900;margin-bottom:17px}.card p{margin:0;color:var(--muted)}
+    .route{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.route a{display:block;text-decoration:none}.route article{height:100%;transition:.2s transform,.2s box-shadow}.route a:hover article{transform:translateY(-3px);box-shadow:var(--shadow)}
+    .tag{display:inline-block;padding:5px 9px;border-radius:999px;background:var(--amber);color:#664b00;font-size:.76rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em}
+    .url{display:block;margin-top:13px;font:13px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace;color:#46705d;word-break:break-all}
+    .checklist{counter-reset:step;display:grid;gap:15px;max-width:900px}.check{counter-increment:step;display:grid;grid-template-columns:48px 1fr;gap:17px;align-items:start;padding:20px;border:1px solid var(--line);background:#fff;border-radius:17px}.check:before{content:counter(step);display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:var(--green);color:#fff;font-weight:900}.check p{margin:5px 0 0;color:var(--muted)}
+    .disclosure{padding:26px;border:1px solid #e4c56b;background:#fff8e2;border-radius:20px}.disclosure h3{color:#624700}.disclosure p:last-child{margin-bottom:0}
+    footer{padding:42px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}.footer-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}.footer-grid p{margin:0;max-width:760px}
+    @media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:42px}.visual{min-height:auto}.grid,.route{grid-template-columns:1fr}.hero h1{font-size:clamp(2.7rem,13vw,4.5rem)}}
+  </style>
+</head>
+<body>
+  <header class="wrap"><a class="brand" href="#top"><span class="mark">YR</span><span>Yono Directory Reading Notes</span></a></header>
+  <div id="top" class="wrap hero">
+    <div>
+      <span class="eyebrow">Independent navigation guide · 18+</span>
+      <h1>Read the page, verify the source, then decide.</h1>
+      <p class="lead">Similar names can make real-money gaming directories difficult to audit. This source-led map helps adult readers separate page identity from promotional claims and record what still needs independent verification.</p>
+      <div class="notice"><strong>Risk notice:</strong> Real-money games can cause financial loss and may be restricted where you live. This page does not recommend depositing, downloading an APK, or treating bonuses and withdrawals as guaranteed.</div>
+    </div>
+    <div class="visual" aria-label="Illustration of separate directory records">
+      <div class="screen"><small>REFERENCE CARDS</small>
+        <div class="row"><span class="icon">01</span><div><strong>Exact title</strong><br><small>Match the heading to the URL</small></div></div>
+        <div class="row"><span class="icon">02</span><div><strong>Evidence status</strong><br><small>Separate observed from unverified</small></div></div>
+        <div class="row"><span class="icon">03</span><div><strong>Local rules</strong><br><small>Check legality and age restrictions</small></div></div>
+        <div class="row"><span class="icon">04</span><div><strong>Destination audit</strong><br><small>Inspect where every button leads</small></div></div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="soft"><div class="wrap">
+      <h2>A four-pass reading method</h2>
+      <p class="intro">A directory page can be useful for navigation without being proof that every claim is current. Apply the same short process to every listing so attractive numbers do not replace evidence.</p>
+      <div class="grid">
+        <article class="card"><span class="num">1</span><h3>Confirm identity</h3><p>Copy the complete page title and exact URL. One changed word or number can identify a different listing.</p></article>
+        <article class="card"><span class="num">2</span><h3>Label each claim</h3><p>Mark statements as directory claims until a current operator document or another reliable source confirms them.</p></article>
+        <article class="card"><span class="num">3</span><h3>Inspect the destination</h3><p>Before following a download or registration button, check the destination domain, certificate, permissions, and publisher identity.</p></article>
+        <article class="card"><span class="num">4</span><h3>Check local rules</h3><p>Real-money gaming laws vary by location and can change. Confirm age, state, tax, and access rules independently.</p></article>
+        <article class="card"><span class="num">5</span><h3>Ignore urgency</h3><p>Countdowns, large bonuses, and instant-withdrawal language should never replace written terms or a risk check.</p></article>
+        <article class="card"><span class="num">6</span><h3>Record the date</h3><p>Note when you checked each page. A directory entry, APK, offer, or external link may change later.</p></article>
+      </div>
+    </div></section>
+
+    <section><div class="wrap">
+      <h2>Selected YonoGameLogin pages</h2>
+      <p class="intro">The following links are presented as a reading set, not as endorsements. They lead to pages on YonoGameLogin.com, an independent directory that describes real-money apps and promotional terms.</p>
+      <div class="route">
+        <a href="https://yonogamelogin.com/" target="_blank" rel="noopener"><article class="card"><span class="tag">Start here</span><h3>All Yono Games directory</h3><p>Use the homepage to understand the directory's categories and to recover if a saved deep link changes.</p><span class="url">https://yonogamelogin.com/</span></article></a>
+        <a href="https://yonogamelogin.com/yono-games/" target="_blank" rel="noopener"><article class="card"><span class="tag">Broad title</span><h3>Yono Games</h3><p>Check whether the page heading, URL slug, publisher language, and outbound destination describe the same product.</p><span class="url">https://yonogamelogin.com/yono-games/</span></article></a>
+        <a href="https://yonogamelogin.com/yono-rummy/" target="_blank" rel="noopener"><article class="card"><span class="tag">Card game</span><h3>Yono Rummy</h3><p>Keep claims about rummy formats, eligibility, promotional terms, and withdrawal conditions in separate evidence fields.</p><span class="url">https://yonogamelogin.com/yono-rummy/</span></article></a>
+        <a href="https://yonogamelogin.com/yono-arcade/" target="_blank" rel="noopener"><article class="card"><span class="tag">Arcade label</span><h3>Yono Arcade</h3><p>Do not assume an arcade-branded listing has the same operator, permissions, or risk profile as other Yono-named pages.</p><span class="url">https://yonogamelogin.com/yono-arcade/</span></article></a>
+        <a href="https://yonogamelogin.com/jaiho-rummy/" target="_blank" rel="noopener"><article class="card"><span class="tag">Distinct name</span><h3>Jaiho Rummy</h3><p>Preserve the full title in your notes; writing only “rummy” makes later verification ambiguous.</p><span class="url">https://yonogamelogin.com/jaiho-rummy/</span></article></a>
+        <a href="https://yonogamelogin.com/yes-spin/" target="_blank" rel="noopener"><article class="card"><span class="tag">Spin label</span><h3>Yes Spin</h3><p>Verify the exact destination and terms instead of transferring assumptions from other spin- or slots-named pages.</p><span class="url">https://yonogamelogin.com/yes-spin/</span></article></a>
+        <a href="https://yonogamelogin.com/yono-777/" target="_blank" rel="noopener"><article class="card"><span class="tag">Numeric name</span><h3>Yono 777</h3><p>Confirm every digit in the title and slug. Similar numeric names are especially easy to mix up in saved notes.</p><span class="url">https://yonogamelogin.com/yono-777/</span></article></a>
+      </div>
+    </div></section>
+
+    <section class="soft"><div class="wrap">
+      <h2>Before following an APK link</h2>
+      <div class="checklist">
+        <div class="check"><div><h3>Identify the actual publisher</h3><p>A directory and an app operator are not automatically the same organization. Look for verifiable company and support details.</p></div></div>
+        <div class="check"><div><h3>Confirm device protections</h3><p>Do not disable security controls merely because a page tells you to. Scan files and review requested permissions before installation.</p></div></div>
+        <div class="check"><div><h3>Read the complete financial terms</h3><p>Check wagering requirements, fees, identity checks, withdrawal limits, complaint routes, and account-closure rules. Screenshots and headline bonuses are incomplete evidence.</p></div></div>
+        <div class="check"><div><h3>Use a loss limit, not a target</h3><p>Never treat gambling as income. If play is legal and you choose to participate, set a strict affordable-loss limit and stop when it is reached.</p></div></div>
+      </div>
+    </div></section>
+
+    <section><div class="wrap">
+      <div class="disclosure">
+        <h3>Disclosure and scope</h3>
+        <p>This reference page was prepared for YonoGameLogin.com and links to pages on that website. That relationship is disclosed so readers can judge the source appropriately. The page does not independently verify claims about “official” status, safety, user counts, bonuses, deposits, withdrawals, licensing, or legality.</p>
+        <p>Nothing here is financial or legal advice. Adults should check current local law and operator documentation, and should not proceed if identity, licensing, security, or financial terms cannot be independently verified.</p>
+      </div>
+    </div></section>
+  </main>
+  <footer><div class="wrap footer-grid"><p><strong>Yono Directory Reading Notes</strong><br>Independent source-checking framework for adults. No guarantees, rankings, or “best app” claims.</p><p>Last editorial review: 17 December 2026</p></div></footer>
+</body>
+</html>
